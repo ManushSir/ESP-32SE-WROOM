@@ -41,7 +41,7 @@ void vTaskReadPin(void *pvParameters)
 		adc_oneshot_read(Pinread,ADC_ONE,&read_pot);
 		float read_volt = (read_pot*3.3)/width;
 		Duty = read_pot;
-		printf("Potentiometer = %d \t The potentiometer Voltage = %0.1f\nVolt \t Duty = %d\n", read_pot,read_volt,Duty);
+		printf("\nPotentiometer = %d \t The potentiometer Voltage = %0.1fVolt \t Duty = %d\n", read_pot,read_volt,Duty);
         vTaskDelay(pdMS_TO_TICKS(500));	
 	}
 }
