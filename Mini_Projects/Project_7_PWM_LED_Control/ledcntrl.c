@@ -88,7 +88,7 @@ void vTaskBrightness(void *pvParameters)
 
 void app_main(void)
 {
-	xTaskCreatePinnedToCore(vTaskReadPin,"Task to read potentiometer",4096,NULL,3,NULL,1);
+	xTaskCreatePinnedToCore(vTaskReadPin,"Potentiometer Task",4096,NULL,3,NULL,1);
 	xTaskCreatePinnedToCore(vTaskBrightness,"PWM LED",4096,NULL,3,NULL,0);
 }
 
