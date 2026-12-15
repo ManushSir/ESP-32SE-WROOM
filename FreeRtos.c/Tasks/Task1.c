@@ -1,5 +1,5 @@
 /*In this task, we have created task one and two with same priority. They execute togaether  simulatneously. 
-However the speed is high ao you cannot see the significant delay. */
+However the speed is high ao you cannot see the significant delay.  */
 
 #include <stdio.h>
 #include <FreeRTOSConfig.h>
