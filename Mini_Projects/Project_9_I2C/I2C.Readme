@@ -13,3 +13,15 @@ The Fast-mode Plus (Fm+) mode allows for communication as high as 1 megabit per 
 These three modes are relatively similar, using a communication structure that is the same. However, all have different timing specifications for each of the modes and hardware implementation of the I2C in the devices are different to accommodate the different speeds.
 I2C also has two other modes for higher data rates. High-speed mode (Hs-mode) has a data rate to 3.4 megabits per second. In this mode, the controller device must first use a controller code to allow for high-speed data transfer. This enables high-speed mode in the target device. This mode can also require an active pullup to drive the communication lines at a higher data rate.
 Ultra-Fast mode (UFm) is the fastest mode of operation and transfers data up to 5Mbps. This mode is write-onlyand omits some I2C features in the communication protocol.
+Advantages and Disadvantages of I2C:
+There is a lot to I2C that might make it sound complicated compared to other protocols, but there are some good reasons why you may or may not want to use I2C to connect to a particular device:
+****Advantages****
+1. Only uses two wires
+2. Supports multiple masters and multiple slaves
+3. ACK/NACK bit gives confirmation that each frame is transferred successfully
+4. Hardware is less complicated than with UARTs
+5. Well known and widely used protocol
+****Disadvantages****
+1. Slower data transfer rate than SPI
+2. The size of the data frame is limited to 8 bits
+3. More complicated hardware needed to implement than SPI
