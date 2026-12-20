@@ -21,7 +21,7 @@ There is a lot to I2C that might make it sound complicated compared to other pro
 3. ACK/NACK bit gives confirmation that each frame is transferred successfully
 4. Hardware is less complicated than with UARTs
 5. Well known and widely used protocol
-****Disadvantages****
+***Disadvantages***
 1. Slower data transfer rate than SPI
 2. The size of the data frame is limited to 8 bits
 3. More complicated hardware needed to implement than SPI
