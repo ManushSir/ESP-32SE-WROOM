@@ -15,7 +15,7 @@ I2C also has two other modes for higher data rates. High-speed mode (Hs-mode) ha
 Ultra-Fast mode (UFm) is the fastest mode of operation and transfers data up to 5Mbps. This mode is write-onlyand omits some I2C features in the communication protocol.
 Advantages and Disadvantages of I2C:
 There is a lot to I2C that might make it sound complicated compared to other protocols, but there are some good reasons why you may or may not want to use I2C to connect to a particular device:
-****Advantages****
+***Advantages***
 1. Only uses two wires
 2. Supports multiple masters and multiple slaves
 3. ACK/NACK bit gives confirmation that each frame is transferred successfully
