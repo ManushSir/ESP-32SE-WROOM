@@ -11,5 +11,5 @@
 #include <stdbool.h>
 #include <unistd.h>
 # define GPIO_SDA GPIO_NUM_40
-# define GPIO_SCL GPIO_NUM_39
+# define GPIO_SCL GPIO_NUM_39 # This is the clock
 
