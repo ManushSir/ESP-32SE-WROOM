@@ -17,7 +17,7 @@
 void vTask_I2C(*pvParameters){
 i2c_master_bus_handle_t bus;/*This is a data type provided by ESP-IDF.It represents a handle used to access an I2C master bus.bus is the variable name.*/
 i2c_master_bus_config_t setting = {0};/*i2c_master_bus_config_t is a structure defined by ESP-IDF.
-setting is the variable name.{0} initializes the structure's members to zero.*/
+setting is the variable name.{0} initializes the structure's members to zero*/
 setting.i2c_port = I2C_NUM_0;/*selects the I2C controller.Access the i2c_port member inside the config structure.
 The ESP32-S3 has two I2C controllers:
 I2C_NUM_0
