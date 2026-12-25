@@ -1,5 +1,6 @@
 #include<stdio.h>
 #include "freertos/FreeRTOS.h"
+#include "driver/i2c_master.h"
 #include "freertos/projdefs.h"
 #include "freertos/task.h"
 #include <FreeRTOSConfig.h>
@@ -11,8 +12,8 @@
 #include <stdbool.h>
 #include <unistd.h>
 
-# define GPIO_SDA GPIO_NUM_40 # this is the Data 
-# define GPIO_SCL GPIO_NUM_39 # This is the clock
+# define GPIO_SDA GPIO_NUM_40 /* this is the Data */
+# define GPIO_SCL GPIO_NUM_39 /* This is the clock */
 
 void vTask_I2C(*pvParameters){
 i2c_master_bus_handle_t bus;/*This is a data type provided by ESP-IDF.It represents a handle used to access an I2C master bus.bus is the variable name.*/
